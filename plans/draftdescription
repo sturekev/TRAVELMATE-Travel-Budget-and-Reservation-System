@@ -1,0 +1,68 @@
+Application: TRAVELMATE – Travel Budget and Reservation System
+
+required: Travel Reservation
+
+Purpose: Collect travel and reservation details and calculate an estimated trip
+budget.
+
+Class:
+
+private data_member
+    private var: 
+        string travelerName;
+        string destination;
+        string transportationType;
+        string hotelName;
+        int numberOfDays;
+        double transportationCost;
+        double hotelCostPerNight;
+        double dailyFoodBudget;
+        double totalCost;
+    
+    function methods:
+        void inputData();
+        double calculateHotelCost();
+        double calculateFoodCost();
+        void calculateTotalCost();
+        void displayMessage();
+        void resetData();
+
+public menu
+
+    fucntion features:
+        1. Enter Traveler Information
+        2. Calculate Hotel Cost
+        3. Calculate Food Cost
+        4. Calculate Total Travel Cost
+        5. Display Travel Report
+        6. Reset Travel Information
+        7. Exit
+
+    menu total cost calculation sameple:
+        Total = transportationCost + 
+            (numberOfDays × hotelCostPerNight) + (numberOfDays × dailyFoodBudget).
+        
+        note: Days must be > 0 and costs must be nonnegative. 
+            Display calculated amounts clearly.
+
+
+Required public methods for every assigned class
+    void generateAIAdvice();
+    void generateRecordFingerprint();
+    void verifyRecordIntegrity();
+    void displayQuantumResearch();
+    
+    Note: 
+        AI-inspired: 
+            Ask the user for a total trip budget and compare it with calculated travel cost;
+            recommend a reduction in hotel, food, or transportation spending when over budget. 
+        Blockchaininspired: 
+            Fingerprint traveler/reservation fields and the calculated total; 
+            verify changes. 
+        Quantum research: 
+            Discuss route or scheduling optimization and explain why this simple single-trip calculator does not need quantum computing. 
+            Use fictional traveler details.
+
+UML required:
+    Update the UML with both additional private fields and all four methods. 
+    Ensure that getters/setters, constructor, and displayMessage() remain part of the original requirements.
