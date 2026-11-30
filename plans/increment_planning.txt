@@ -1,0 +1,7 @@
+State
+1. constructor project: done, tested
+2. construct core features: planned, done, tested
+3. feat/ menu appearance as terminal: planned, done, tested
+4. AI- extension: research, planned, done tested
+5. blockchain: research, planned, done, tested
+6. quantum computing: research, planned, done

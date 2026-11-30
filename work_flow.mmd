@@ -1,0 +1,22 @@
+flowchart TD
+    Backlog[Project requirements and increment plan] --> Select[Select next increment]
+    Select --> Research[Research if needed]
+    Research --> Plan[Plan the increment]
+    Plan --> Implement[Implement the increment]
+    Implement --> Test[Test the increment]
+    Test --> Review{Requirements met?}
+    Review -->|No| Plan
+    Review -->|Yes| Deliver[Complete and review increment]
+    Deliver --> More{More increments?}
+    More -->|Yes| Select
+    More -->|No| Finish[Project increments complete]
+
+    subgraph Increments[Planned increment sequence]
+        direction LR
+        Setup[1. Project setup] --> Core[2. Core features]
+        Core --> Terminal[3. Terminal menu]
+        Terminal --> AI[4. AI-inspired extension]
+        AI --> Blockchain[5. Blockchain-inspired extension]
+        Blockchain --> Quantum[6. Quantum computing research]
+    end
+    Backlog -. defines sequence .-> Setup

@@ -111,8 +111,3 @@ void system_run(){
         }
     }
 }
-
-int main() {
-    system_run();
-    return 0;
-}

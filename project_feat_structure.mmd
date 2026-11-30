@@ -1,0 +1,19 @@
+flowchart TD
+    Start[Start application] --> Main[main.cpp: system_run]
+    Main --> Traveler[Create data_member traveler]
+    Traveler --> Menu[Display terminal menu]
+    Menu --> Choice{Select an option}
+    Choice -->|1| Input[Enter traveler information]
+    Choice -->|2| Display[Display traveler information]
+    Choice -->|3| Total[Calculate total travel cost]
+    Choice -->|4| Hotel[Calculate hotel cost]
+    Choice -->|5| Food[Calculate food cost]
+    Choice -->|6| Reset[Reset traveler data]
+    Choice -->|7| Exit[Exit application]
+    Choice -->|Invalid option| Menu
+    Input --> Menu
+    Display --> Menu
+    Total --> Menu
+    Hotel --> Menu
+    Food --> Menu
+    Reset --> Menu
