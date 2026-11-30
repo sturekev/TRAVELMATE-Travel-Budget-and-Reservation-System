@@ -55,13 +55,16 @@ Required public methods for every assigned class
     Note: 
         AI-inspired: 
             Ask the user for a total trip budget and compare it with calculated travel cost;
-            recommend a reduction in hotel, food, or transportation spending when over budget. 
+            recommend a reduction in hotel, food, or transportation spending when over budget.
+            (suggestion and other) 
         Blockchaininspired: 
             Fingerprint traveler/reservation fields and the calculated total; 
             verify changes. 
+            (security and Fingerprint)
         Quantum research: 
             Discuss route or scheduling optimization and explain why this simple single-trip calculator does not need quantum computing. 
             Use fictional traveler details.
+            (no need) required explanation
 
 UML required:
     Update the UML with both additional private fields and all four methods. 
