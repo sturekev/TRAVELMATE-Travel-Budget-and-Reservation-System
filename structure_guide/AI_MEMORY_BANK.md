@@ -14,9 +14,9 @@ work. Check facts against the current code before relying on them.
   traveler data and cost calculations.
 - AI-inspired, blockchain-inspired, and quantum-related extensions are
   described in the README as planned or not connected to the menu.
-- Each extension folder under `sources/Extention/` has a research design README
-  based on its planning notes. The diagrams describe proposed integrations,
-  not existing core functionality.
+- Each extension folder under `sources/Extention/` has a research design
+  Markdown document based on its planning notes. The diagrams describe
+  proposed integrations, not existing core functionality.
 
 ## Build and verification
 
