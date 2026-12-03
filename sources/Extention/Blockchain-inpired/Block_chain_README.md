@@ -7,6 +7,7 @@ AI actions and invitation-based travel-plan sharing. The intended purpose is
 controlled collaboration and an auditable record of important decisions. No
 blockchain, invitation, account, or biometric integration exists in the core;
 this document describes a possible design, not an implemented feature.
+[`blockchain_ext.h`](blockchain_ext.h) declares an empty placeholder class.
 
 ## Proposed functions and core interaction
 

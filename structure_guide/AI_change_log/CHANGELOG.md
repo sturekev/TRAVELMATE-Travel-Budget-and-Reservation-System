@@ -4,6 +4,57 @@ Append an entry after each AI-assisted repository change. Use local time with
 its UTC offset, identify the request and changed files, and report checks and
 limitations. Do not include secrets, private data, or conversation transcripts.
 
+## 2026-12-02 21:44:42 -06:00
+
+- Request: Create a presentation structure guide based on the sample PowerPoint
+  and export its embedded images.
+- Changes: Added `structure_guide/PRESENTATION_GUIDE.md`; linked it in
+  `README.md`; extracted `image1.jpg`, `image2.png` through `image20.png`,
+  `image21.jpg`, and `image22.jpeg` into `sample/temorary_img/`; updated this
+  log. The source presentation was not modified.
+- Verification: Compared the extracted files with the presentation's embedded
+  media using SHA-256 hashes and checked the guide's local links. No application
+  build or tests were run.
+
+## 2026-12-02 21:40:01 -06:00
+
+- Request: Create blockchain, quantum, and API extension headers and update
+  the project UML.
+- Changes: Added `sources/Extention/Blockchain-inpired/blockchain_ext.h`,
+  `sources/Extention/Quantum_compute_research/quantum_ext.h`, and
+  `sources/Extention/api_request/api_ext.h`; updated their design documents,
+  `structure_guide/TRAVELMATE_UML.md`, and this log. The classes are empty
+  placeholders and are not connected to the application.
+- Verification: Compiled a repeated-include header check and the existing
+  application; validated the Mermaid diagram and local links.
+
+## 2026-12-02 21:37:24 -06:00
+
+- Request: Create a project UML diagram following the UML general guide.
+- Changes: Added `structure_guide/TRAVELMATE_UML.md`, linked it from
+  `README.md`, and updated this log.
+- Verification: Documentation-only change; checked the diagram against the
+  current class declarations, validated Mermaid syntax, and checked local
+  links. No application build or tests were run.
+
+## 2026-12-02 21:26:53 -06:00
+
+- Request: Use the sample abstract as a guide to draft a TRAVELMATE abstract
+  and add it to the README and a separate document.
+- Changes: Added `sample/TRAVELMATE_Abstract.md`, updated the abstract section
+  in `README.md`, and updated this log. Preserved the sample DOCX.
+- Verification: Documentation-only change; checked that both abstracts match
+  and that the README link resolves. No application build or tests were run.
+
+## 2026-12-02 21:23:18 -06:00
+
+- Request: Update the project README to reflect the extension documents and
+  their proposed changes.
+- Changes: Updated `README.md` with the four extension proposals, their current
+  status, and links to their design documents; updated this log.
+- Verification: Documentation-only change; checked local Markdown links and
+  whitespace. No application build or tests were run.
+
 ## 2026-12-02 21:18:52 -06:00
 
 - Request: Fix the AI-inspired documentation using its planning notes and

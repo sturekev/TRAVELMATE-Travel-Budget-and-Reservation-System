@@ -6,6 +6,7 @@ The [planning notes](api_planing.txt) propose multiple APIs for current prices
 and a backend dataset for AI analysis. The goal is to compare travel options
 and support informed suggestions. No pricing API, backend database, or AI data
 pipeline is currently connected to the core.
+[`api_ext.h`](api_ext.h) declares an empty placeholder class.
 
 ## Proposed functions and core interaction
 

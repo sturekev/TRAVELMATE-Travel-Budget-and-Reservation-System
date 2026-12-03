@@ -8,6 +8,7 @@ distribution (QKD). These are research ideas, not implemented core features.
 Quantum computing is not automatically a solution for high request volume:
 ordinary concurrency, databases, caching, and load testing should be assessed
 first.
+[`quantum_ext.h`](quantum_ext.h) declares an empty placeholder class.
 
 ## Proposed functions and core interaction
 

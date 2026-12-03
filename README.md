@@ -3,6 +3,25 @@
 Travel Budget and Reservation System is a C++ terminal application for
 collecting traveler and trip details and estimating travel costs.
 
+## Abstract
+
+TRAVELMATE is a C++ terminal application designed to help travelers organize
+trip details and estimate travel expenses. Users enter a destination,
+transportation and hotel information, the number of travel days, and
+estimated costs. The application uses the entered transportation cost to
+calculate hotel, food, and total expenses and displays them through a menu.
+Its hotel estimate multiplies the nightly rate by the number of days, while
+the food estimate uses the daily food budget and the same duration.
+
+The project also explores possible extensions for AI-assisted travel
+suggestions, invitation-based collaboration, travel pricing APIs, and quantum
+computing research. These extensions are design proposals rather than
+implemented menu features. The current program provides estimates based on
+user-entered values; it does not retrieve live prices or make reservations.
+
+The abstract is also available as a
+[separate document](sample/TRAVELMATE_Abstract.md).
+
 ## Owner and Links
 
 - **Owner:** Truong Phat Tu
@@ -17,7 +36,8 @@ collecting traveler and trip details and estimating travel costs.
 - Reset the current traveler's information.
 
 The total estimate is the transportation cost plus the hotel cost per night
-and daily food budget, each multiplied by the number of days.
+and daily food budget, each multiplied by the number of days. This is an
+estimate, not a confirmed price or reservation.
 
 ## Build and Run
 
@@ -36,10 +56,12 @@ g++ .\main.cpp -o travelmate.exe
 - `main.cpp`: application entry point and terminal menu.
 - `sources/Core/data_member.h` and `sources/Core/data_member.cpp`: traveler
 	information and cost calculations.
-- `sources/Extention/`: AI-inspired, blockchain-inspired, and quantum research
-	extension areas.
+- `sources/Extention/`: design and research for AI assistance, collaboration,
+  quantum computing, and travel pricing APIs.
 - `plans/`: project requirements and incremental development plan.
 - `structure_guide/`: UML guidance and the
+  [project class diagram](structure_guide/TRAVELMATE_UML.md),
+  [poster presentation guide](structure_guide/PRESENTATION_GUIDE.md),
   [AI usage rules](structure_guide/AI_USAGE_RULES.md),
   [project memory](structure_guide/AI_MEMORY_BANK.md), and
   [AI change log](structure_guide/AI_change_log/CHANGELOG.md).
@@ -71,9 +93,30 @@ flowchart TD
 	Reset --> Menu
 ```
 
-The AI-inspired extension currently contains placeholder methods and is not
-connected to the menu. Blockchain and quantum computing are planned research
-areas, not part of the current application flow.
+## Proposed Extensions
+
+The following are research and design proposals, not available menu features.
+Their documents include proposed core interactions, diagrams, and research
+references. The AI class currently contains placeholder methods that only print
+messages; it is not connected to the menu.
+
+- [AI-inspired assistant](sources/Extention/AI-Inspired/AI_Inspire.md):
+  optional voice interaction, trip analysis, suggestions, and user-approved
+  laptop actions. The existing core calculation would remain authoritative.
+- [Blockchain-inspired collaboration](sources/Extention/Blockchain-inpired/Block_chain_README.md):
+  invitation-based sharing, action approval, and an optional audit record.
+  The design compares a conventional database and audit log with a blockchain
+  before choosing an approach.
+- [Quantum computing research](sources/Extention/Quantum_compute_research/Quantum_README.md):
+  experimental route optimization compared with a classical baseline, plus
+  separate research into post-quantum communication security.
+- [Travel pricing APIs and analysis data](sources/Extention/api_request/API_README.md):
+  compare provider quotes and collect permitted data for future analysis.
+  The current application has no connected pricing API or backend database.
+
+These designs would require new models, interfaces, and validation before
+integration. Sharing trip data with external services or applying proposed
+changes would require appropriate user consent and confirmation.
 
 ## Incremental Development Workflow
 

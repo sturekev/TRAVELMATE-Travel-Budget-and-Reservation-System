@@ -1,1 +1,6 @@
 *.out
+*.docx
+*.pptx
+*.o
+*.gch
+*.obj
