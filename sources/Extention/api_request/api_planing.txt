@@ -1,0 +1,2 @@
+- access to multi api for real time pricing
+- collect database for AI in analyze purpose in backend system 

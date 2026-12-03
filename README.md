@@ -39,6 +39,10 @@ g++ .\main.cpp -o travelmate.exe
 - `sources/Extention/`: AI-inspired, blockchain-inspired, and quantum research
 	extension areas.
 - `plans/`: project requirements and incremental development plan.
+- `structure_guide/`: UML guidance and the
+  [AI usage rules](structure_guide/AI_USAGE_RULES.md),
+  [project memory](structure_guide/AI_MEMORY_BANK.md), and
+  [AI change log](structure_guide/AI_change_log/CHANGELOG.md).
 
 ## Current Application
 

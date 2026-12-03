@@ -1,0 +1,6 @@
+Ai-inspire application
+
+- voice over application
+- analyzing
+- suggestion
+- AI action through laptop 
