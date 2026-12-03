@@ -19,6 +19,18 @@ collecting traveler and trip details and estimating travel costs.
 The total estimate is the transportation cost plus the hotel cost per night
 and daily food budget, each multiplied by the number of days.
 
+## Build and Run
+
+From the project directory, compile and run the application with:
+
+```powershell
+g++ .\main.cpp -o travelmate.exe
+.\travelmate.exe
+```
+
+`main.cpp` includes the implementation directly, so do not also pass
+`data_member.cpp` to the compiler.
+
 ## Project Structure
 
 - `main.cpp`: application entry point and terminal menu.

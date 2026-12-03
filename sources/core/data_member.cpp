@@ -20,6 +20,8 @@ data_member::data_member() {
     transportationCost = 0.0;
     hotelCostPerNight = 0.0;
     dailyFoodBudget = 0.0;
+    hotelCost = 0.0;
+    foodCost = 0.0;
     totalCost = 0.0;
 }
 
@@ -54,6 +56,15 @@ double data_member::getHotelCostPerNight() {
 double data_member::getDailyFoodBudget() {
     return dailyFoodBudget;
 }
+
+double data_member::getHotelCost() {
+    return hotelCost;
+}
+
+double data_member::getFoodCost() {
+    return foodCost;
+}
+
 
 double data_member::getTotalCost() {
     return totalCost;
@@ -116,15 +127,18 @@ void data_member::inputData() {
 }
 
 double data_member::calculateHotelCost() {
-    return hotelCostPerNight * numberOfDays;
+    hotelCost = hotelCostPerNight * numberOfDays;
+    return hotelCost;
 }
 
 double data_member::calculateFoodCost() {
-    return dailyFoodBudget * numberOfDays;
+    foodCost = dailyFoodBudget * numberOfDays;
+    return foodCost;
 }
 
-void data_member::calculateTotalCost() {
+double data_member::calculateTotalCost() {
     totalCost = transportationCost + calculateHotelCost() + calculateFoodCost();
+    return totalCost;
 }
 
 void data_member::displayMessage() {
@@ -137,6 +151,8 @@ void data_member::displayMessage() {
     cout << "Hotel Cost per Night: " << hotelCostPerNight << endl;
     cout << "Daily Food Budget: " << dailyFoodBudget << endl;
     cout << "Total Cost: " << totalCost << endl;
+    cout << "Hotel Cost: " << hotelCost << endl;
+    cout << "Food Cost: " << foodCost << endl;
 }
 
 void data_member::resetData() {
@@ -149,5 +165,7 @@ void data_member::resetData() {
     hotelCostPerNight = 0.0;
     dailyFoodBudget = 0.0;
     totalCost = 0.0;
+    hotelCost = 0.0;
+    foodCost = 0.0;
 }
 

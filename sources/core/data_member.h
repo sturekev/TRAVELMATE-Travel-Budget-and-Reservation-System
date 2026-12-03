@@ -9,6 +9,9 @@
 /////////////////////////////////////////////////////////////////////////////////////
 
 
+#ifndef DATA_MEMBER_H
+#define DATA_MEMBER_H
+
 #include <iostream>
 #include <string>
 #include <array>
@@ -21,11 +24,13 @@ class data_member {
         void inputData();
         double calculateHotelCost();
         double calculateFoodCost();
-        void calculateTotalCost();
+        double calculateTotalCost();
         void displayMessage();
         void resetData();
 
         // Constructor
+        data_member();
+
         // getter methods
         string getTravelerName();
         string getDestination();
@@ -36,6 +41,8 @@ class data_member {
         double getHotelCostPerNight();
         double getDailyFoodBudget();
         double getTotalCost();
+        double getHotelCost();
+        double getFoodCost();
         // Setter methods
         void setTravelerName(const string& name);
         void setDestination(const string& dest);
@@ -57,4 +64,8 @@ class data_member {
         double hotelCostPerNight;
         double dailyFoodBudget;
         double totalCost;
+        double hotelCost;
+        double foodCost;
 };
+
+#endif

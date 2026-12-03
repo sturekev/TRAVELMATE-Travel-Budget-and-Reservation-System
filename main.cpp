@@ -26,19 +26,22 @@ void system_first_message() {
 
 void display_total_calculation_message(data_member &t) {
     cout << "Calculating total travel cost..." << endl;
-    t.calculateTotalCost();
+     t.calculateTotalCost();
+    cout << "Total cost: " << t.getTotalCost() << endl;
     cout << "Total travel cost calculated." << endl;
 }
 
 void display_hotel_cost_message(data_member &t) {
     cout << "Calculating hotel cost..." << endl;
-    cout << "Hotel cost: " << t.calculateHotelCost() << endl;
+    t.calculateHotelCost();
+    cout << "Hotel cost: " << t.getHotelCost() << endl;
     cout << "Hotel cost calculation completed." << endl;
 }
 
 void display_food_cost_message(data_member &t) {
     cout << "Calculating food cost..." << endl;
-    cout << "Food cost: " << t.calculateFoodCost() << endl;
+    t.calculateFoodCost();
+    cout << "Food cost: " << t.getFoodCost() << endl;
     cout << "Food cost calculation completed." << endl;
 }
 
@@ -110,4 +113,9 @@ void system_run(){
                 cout << "Invalid option. Please try again." << endl;
         }
     }
+}
+
+int main() {
+    system_run();
+    return 0;
 }
