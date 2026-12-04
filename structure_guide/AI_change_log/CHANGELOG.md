@@ -4,6 +4,19 @@ Append an entry after each AI-assisted repository change. Use local time with
 its UTC offset, identify the request and changed files, and report checks and
 limitations. Do not include secrets, private data, or conversation transcripts.
 
+## 2026-12-03 20:31:25 -06:00
+
+- Request: Create a TRAVELMATE poster PowerPoint in `sample/`, following the
+  presentation guide and sample layout and using project diagrams.
+- Changes: Added `sample/TRAVELMATE_Poster.pptx` as a single-slide, 48-by-36-inch
+  four-column poster. It uses four project diagrams and distinguishes current
+  functionality from proposed extensions; unrelated sample-poster images were
+  not reused. Updated this log.
+- Verification: Compiled and ran the current app with the guide's illustrative
+  inputs; it printed `Total cost: 310`. Checked the PPTX ZIP, XML, package
+  relationships, slide bounds, dimensions, and embedded project images. No
+  visual render check was run.
+
 ## 2026-12-02 21:44:42 -06:00
 
 - Request: Create a presentation structure guide based on the sample PowerPoint
