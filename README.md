@@ -26,8 +26,8 @@ The abstract is also available as a
 
 - **Owner:** Truong Phat Tu
 - **GitHub:** [TRAVELMATE repository](https://github.com/sturekev/TRAVELMATE-Travel-Budget-and-Reservation-System)
-- **YouTube:** Link not provided yet
-- **LinkedIn:** Link not provided yet
+- **YouTube:** [YoutubeLink]{https://youtu.be/DuC8KBn5kac}
+- **LinkedIn:** [LinkedinLink]{https://lnkd.in/p/gBChQyyk}
 
 ## Features
 

@@ -4,6 +4,17 @@ Append an entry after each AI-assisted repository change. Use local time with
 its UTC offset, identify the request and changed files, and report checks and
 limitations. Do not include secrets, private data, or conversation transcripts.
 
+## 2026-12-04 00:32:49 -06:00
+
+- Request: Draft a project-relevant LinkedIn post and YouTube description from
+  the supplied LinkedIn example.
+- Changes: Added copy to `sample/media_asset/linkedIn_post.md` and
+  `sample/media_asset/youtube_post.md`; both describe the verified example and
+  distinguish current functionality from proposed extensions. Updated this log.
+- Verification: Checked the copy against the README's documented features,
+  limitations, calculation, and repository URL. No application build or tests
+  were run.
+
 ## 2026-12-03 20:31:25 -06:00
 
 - Request: Create a TRAVELMATE poster PowerPoint in `sample/`, following the
